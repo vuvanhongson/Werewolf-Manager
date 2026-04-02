@@ -1,0 +1,22 @@
+# Các file tự động tạo bởi Flutter/Dart
+.dart_tool/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IDE/Editor (VS Code, Android Studio, IntelliJ)
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# Hệ điều hành/Tạm thời
+.DS_Store
+*.log
+doc/api/
+
+# Cấu hình riêng tư (Nên bỏ qua)
+.env
+.env.local
